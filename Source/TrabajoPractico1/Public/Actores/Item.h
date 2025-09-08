@@ -27,8 +27,6 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Props")
 	int defensa;
 
-	UPROPERTY(EditAnywhere,BlueprintReadWrite)
-	void MostrarMensaje();
 
 protected:
 	// Called when the game starts or when spawned

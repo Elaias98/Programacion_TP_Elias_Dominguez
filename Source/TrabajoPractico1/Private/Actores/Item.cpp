@@ -11,17 +11,7 @@ AItem::AItem()
 
 }
 
-void AItem::MostrarMensaje()
-{
-	if (GEngine) {
-		GEngine->AddOnScreenDebugMessage(
-			-1,
-			2.f,
-			FColor::Blue,
-			FString::Printf(TEXT("Hola"))
-		);
-	}
-}
+
 
 // Called when the game starts or when spawned
 void AItem::BeginPlay()
